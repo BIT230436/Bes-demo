@@ -1,0 +1,15 @@
+Library/
+Logs/
+UserSettings/
+Temp/
+Obj/
+Build/
+Builds/
+
+.vscode/
+
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
